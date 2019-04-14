@@ -7,6 +7,7 @@ The file has the following structure:
   "cipherText" : "fa1cb53de945bd8ae31c321df66374861ec23250996cb4101d1355d4428973e9",
   "salt" : "14c0ca3d1681e19feeaa79cbbf967c56fd74c7089eed6c65bb2da66c8412ef08",
   "iv" : "562e08c459747222b6d6364e0c985816",
+  "mac" : "8db4611c7a33da67ed2a58bd7958c014366705d23cac73d0b319742a64e99dd3",
   "cipherParams" : {
     "prf" : "HmacSHA512",
     "c" : 208664,
