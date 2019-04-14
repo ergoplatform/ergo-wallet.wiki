@@ -19,6 +19,7 @@ The file has the following structure:
 * `cipherText` - seed in encrypted form
 * `salt` - sequence of bits, known as a cryptographic salt
 * `iv` - 128-bit cipher initialization vector
+* `mac` - encryption key MAC
 * `cipherParams`
     * `prf` - pseudo-random function with output of length `dkLen` (PBKDF2 param). Possible options for now are [`HmacSHA1`, `HmacSHA256`, `HmacSHA512`], may be extended in the future.
     * `c` - number of PBKDF2 iterations (PBKDF2 param)
